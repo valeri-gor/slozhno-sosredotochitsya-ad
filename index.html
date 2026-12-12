@@ -4,11 +4,23 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="any" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
+
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +47,196 @@
           </li>
         </ul>
       </nav>
+
+      <h1 class="page-title header__title" lang="en">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сконцентрироваться, особенно когда очень надо
+      </p>
     </header>
+
+    <main class="content">
+      <section class="content__section content__section_type_reasons">
+        <h2 class="content__title">Почему сосредоточиться так сложно</h2>
+
+        <div class="content__cards">
+          <article class="content__card">
+            <h3 class="content__subtitle title-decor">Многозадачность</h3>
+            <p class="content__text">
+              Когда важных дел много, хочется взяться за все сразу. Но внимание
+              приходится переключать с одной задачи на другую. Каждый раз
+              нужно вспоминать, на чём мы остановились, и заново вникать в
+              работу. Если несколько дел требуют одинаково много внимания,
+              мы быстрее устаём, чаще ошибаемся и тратим больше времени.
+            </p>
+          </article>
+
+          <article class="content__card">
+            <h3 class="content__subtitle title-decor">Дофамин</h3>
+            <p class="content__text">
+              У сложной задачи результат обычно появляется не сразу. У
+              уведомлений, коротких видео и ленты новостей он почти мгновенный:
+              всегда найдётся что-то новое. Поэтому отложить работу на минуту
+              так легко. Когда это повторяется снова и снова, вернуться к
+              задаче и удержать на ней внимание становится труднее.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content__section content__section_type_distractions">
+        <h2 class="content__title">Что снижает концентрацию внимания?</h2>
+
+        <div class="content__cards">
+          <article class="content__card">
+            <h3 class="content__subtitle title-decor">Концентрация</h3>
+            <p class="content__text">
+              Долго следить за одним делом утомительно. Иногда это случается,
+              когда задача сложная, а иногда — когда она однообразная.
+              Если заметила, что перечитываешь одну строку и теряешь её смысл,
+              сделай короткий перерыв. Так проще вернуться к тому месту,
+              на котором остановилась.
+            </p>
+          </article>
+
+          <article class="content__card">
+            <h3 class="content__subtitle title-decor">Еда</h3>
+            <p class="content__text">
+              Сладкий перекус удобно взять на бегу, но чувство сытости может
+              быстро пройти. Если голод снова отвлекает от работы, устроить
+              полноценный перерыв на еду бывает проще, чем постоянно
+              прерываться на небольшие перекусы.
+            </p>
+          </article>
+
+          <article class="content__card">
+            <h3 class="content__subtitle title-decor">Гаджеты</h3>
+            <p class="content__text">
+              Сообщение, новое видео и открытая вкладка могут отвлечь
+              буквально на несколько секунд. Но затем ещё нужно вспомнить,
+              что делала до этого. Если нужно закончить сложную задачу,
+              попробуй убрать телефон со стола и закрыть вкладки, которые
+              сейчас не нужны.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content__section content__section_type_advice">
+        <h2 class="content__title">
+          Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх
+          секунд)
+        </h2>
+
+        <div class="content__advice">
+          <h3 class="content__subtitle title-decor">
+            5 простых (на самом деле не очень) советов
+          </h3>
+
+          <div class="content__cards">
+            <article class="content__card">
+              <h4 class="content__subtitle content__subtitle_type_tip title-decor">
+                Представьте небо и облака
+              </h4>
+              <p class="content__text">
+                Сделай небольшую паузу и представь, как по небу плывут облака.
+                Если в голову приходит мысль о незаконченной работе,
+                просто заметь её и верни внимание к картинке. Через минуту
+                снова открой задачу и выбери, с какого действия продолжить.
+              </p>
+            </article>
+
+            <article class="content__card">
+              <h4 class="content__subtitle content__subtitle_type_tip title-decor">
+                Включите музыку
+              </h4>
+              <p class="content__text">
+                Выбери спокойную музыку, к которой не хочется прислушиваться.
+                Можно попробовать инструментальный плейлист или ровный
+                фоновый шум. Если замечаешь, что следишь за мелодией
+                вместо работы, попробуй тишину.
+              </p>
+            </article>
+
+            <article class="content__card">
+              <h4 class="content__subtitle content__subtitle_type_tip title-decor">
+                Прогуляйтесь
+              </h4>
+              <p class="content__text">
+                Если долго сидишь над одной задачей, встань и пройдись.
+                Можно выйти в сквер или просто обойти дом. Пауза даёт
+                возможность отвести взгляд от экрана и вернуться к работе,
+                когда станет легче переключиться обратно.
+              </p>
+            </article>
+
+            <article class="content__card">
+              <h4 class="content__subtitle content__subtitle_type_tip title-decor">
+                Хорошо ешьте
+              </h4>
+              <p class="content__text">
+                Выдели время на обычный приём пищи. Например, можно
+                приготовить овощи с фасолью или чечевицей, добавить крупу
+                или цельнозерновой хлеб. Когда есть время спокойно поесть,
+                проще заметить, насытилась ли ты.
+              </p>
+            </article>
+
+            <article class="content__card">
+              <h4 class="content__subtitle content__subtitle_type_tip title-decor">
+                Читайте
+              </h4>
+              <p class="content__text">
+                Возьми книгу, которую действительно хочется читать, и
+                попробуй провести с ней несколько минут без уведомлений.
+                История даёт одну понятную задачу: следить за тем, что
+                происходит дальше. Начни с нескольких страниц и постепенно
+                увеличивай время, если хочется продолжать.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2 class="gallery__title title-decor">А можно в картинках?</h2>
+        <div class="gallery__images">
+          <img
+            class="gallery__image gallery__image_type_sunset"
+            src="./images/sunset.png"
+            alt="Розовый закат над морем и горами"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_type_ice-cream"
+            src="./images/ice-cream.png"
+            alt="Мороженое с котиками и вафельными трубочками"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_type_tape"
+            src="./images/tape.png"
+            alt="Аудиокассета в фиолетовых тонах"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_type_books"
+            src="./images/books.png"
+            alt="Стопка книг с чашкой наверху"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_type_street"
+            src="./images/street.png"
+            alt="Городская улица в сиреневых тонах"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <p class="page-title footer__title" lang="en">focus</p>
+    </footer>
   </body>
 </html>
